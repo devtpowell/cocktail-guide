@@ -70,7 +70,7 @@ For all of these cocktails, the recipe is for a single, but you can always doubl
 
 ## Martini
 
-One of the most basic cocktails, this is a great place to start. These can be made with vodka or gin. I prefer gin because it's more complex than vodka, but some people hate the stuff. Just make whatever you think Kaity will like more. 
+One of the most basic cocktails, this is a great place to start. These can be made with vodka or gin. I prefer gin because it's more complex than vodka, but some people hate the stuff. Just make whatever you think your guests will like more. 
 
 The traditional martini is garnished with a slice of the skin of a lemon, known as a "lemon twist," giving it a more zippy, citrus profile. A dirty martini is made with olive brine and garnished instead with olives, giving it salinity. How many olives? It depends. One is refined, two is generous, and three is an appetizer. Again, know your audience.
 
