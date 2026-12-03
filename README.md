@@ -16,7 +16,7 @@ After you prepare the cocktail, you'll need to pour it out of whatever you used 
 
 ## The nice-to-haves:
 
-For shaken cocktails, you need something to shake the cocktail. A nice shaking tin will make your life much easier, but you can use a mason jar in a pinch. If you do want to get a nice tin, I like Boston style shaking tins. These are easy to use and easy to clean. Any short YouTube video can teach you how to use these.
+For shaken cocktails, you need something to shake the cocktail. A nice set of tins will make your life much easier, but you can use a mason jar in a pinch. If you do want to get a nice tin, I like Boston style shaking tins. These are easy to use and easy to clean. Any short YouTube video can teach you how to use these.
 
 [Link](https://www.amazon.com/WOTOR-Stainless-Bartending-professional-Bartender/dp/B0CCVFCMG2/ref=sr_1_3_sspa?crid=2S9X8VYJ47Q7L&dib=eyJ2IjoiMSJ9.29WgCjde7uMrS6QRxtjXI5uQfWrmycitzNqZrZIzXkm5Em62u7V4s7YKiT1A2rfYXRwnJSXpNHoirEew5NEBztOUyI10PJ6VHh1XVTJwB6NWrgXNNF3190PEuSPikv7AtGimPBkxLu8_nXJZyFFwVX09b1WIupIPq1wag0iEmdSp8-k9bzutn1rwwykWa3L0zXaqph9RVnYYuwLCX-p49SGM5OelhVgXBFEl_Cg9y3CjCe7wfZ-z5yFTcH_AJvKsxC57H59Ue7coA5dAndfGiK5A-RHuDrI3Xn5DJ0eABqA.n6K-oy86zGKX1uZMAmxMKAdJmh9OJduj0LRPI1clLFY&dib_tag=se&keywords=cocktail%2Bshaking%2Btins&qid=1796056560&sprefix=cocktail%2Bshaking%2Btin%2Caps%2C217&sr=8-3-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1)
 
@@ -48,7 +48,6 @@ If cabinet space is hard to come by, you can go with just coupes. I generally li
 - 12 x Lemons
 - 1 x Bundle of mint
 - 6 x 12 oz. cans of soda water
-- Eggs
 - Cane Sugar
 
 Optional:
@@ -58,7 +57,7 @@ Optional:
 
 # Preparation
 
-I find it best to juice fresh limes and lemons for the juice for cocktails. If that's untenable, you can use preserved juice found in most grocery stores, but the quality is significantly worse. Pasteurization kills off many of the flavor components found in fresh juice.
+I find it best to juice fresh limes and lemons for cocktails. If that's untenable, you can use the preserved juice found in most grocery stores, but the quality is notably worse. Pasteurization kills off many of the flavor components found in fresh juice.
 
 Before you get started with the cocktails that use juice in this list: juice most of your lemons and limes, reserving some for garnish. Juice stays fresh for ~72 hours.
 
@@ -132,11 +131,19 @@ Ingredients:
 - 1 x Egg
 - Angostura bitters
 
+### With egg whites
+
 1. Crack one egg and separate the egg whites from the yolk by passing the yolk back and forth between the two shell halves, catching the egg white in one boston tin. Shake the egg white by itself in your boston tins for 20 seconds.
 2. Open the boston tins, and add bourbon, lemon juice, simple syrup, and ice to the tin with the shaken egg white.
 3. Shake all ingredients for 15-20 seconds.
 4. Strain ingredients into a rocks glass over ice.
 5. Garnish by adding four light dashes of angostura to the foam on the cocktail, then swirl through the angostura with a toothpick to create a swirl pattern.
+
+### Without egg whites
+
+1. Add bourbon, lemon juice, simple syrup, and ice to a boston tin.
+2. Shake all ingredients for 15-20 seconds.
+3. Strain ingredients into a rocks glass over fresh ice.
 
 ## Daiquiri:
 
